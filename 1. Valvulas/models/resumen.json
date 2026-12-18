@@ -1,0 +1,1220 @@
+[
+ {
+  "modelo": "vscs-formac",
+  "nivel": 0,
+  "kB": 27.4,
+  "triangulos": 1648,
+  "mallas": 5
+ },
+ {
+  "modelo": "vscs-formac",
+  "nivel": 1,
+  "kB": 15.6,
+  "triangulos": 656,
+  "mallas": 5
+ },
+ {
+  "modelo": "vscs-formac",
+  "nivel": 2,
+  "kB": 12.3,
+  "triangulos": 320,
+  "mallas": 5
+ },
+ {
+  "modelo": "vscs-m12",
+  "nivel": 0,
+  "kB": 21.1,
+  "triangulos": 1304,
+  "mallas": 5
+ },
+ {
+  "modelo": "vscs-m12",
+  "nivel": 1,
+  "kB": 13.8,
+  "triangulos": 568,
+  "mallas": 5
+ },
+ {
+  "modelo": "vscs-m12",
+  "nivel": 2,
+  "kB": 11.3,
+  "triangulos": 280,
+  "mallas": 5
+ },
+ {
+  "modelo": "vspa26-b52",
+  "nivel": 0,
+  "kB": 89.5,
+  "triangulos": 8754,
+  "mallas": 17
+ },
+ {
+  "modelo": "vspa26-b52",
+  "nivel": 1,
+  "kB": 61.8,
+  "triangulos": 3786,
+  "mallas": 17
+ },
+ {
+  "modelo": "vspa26-b52",
+  "nivel": 2,
+  "kB": 52.3,
+  "triangulos": 2170,
+  "mallas": 17
+ },
+ {
+  "modelo": "vspa18-b52",
+  "nivel": 0,
+  "kB": 94.6,
+  "triangulos": 8884,
+  "mallas": 17
+ },
+ {
+  "modelo": "vspa18-b52",
+  "nivel": 1,
+  "kB": 62.4,
+  "triangulos": 3840,
+  "mallas": 17
+ },
+ {
+  "modelo": "vspa18-b52",
+  "nivel": 2,
+  "kB": 53,
+  "triangulos": 2230,
+  "mallas": 17
+ },
+ {
+  "modelo": "vspa26-m52a",
+  "nivel": 0,
+  "kB": 91.7,
+  "triangulos": 8914,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa26-m52a",
+  "nivel": 1,
+  "kB": 63.6,
+  "triangulos": 3866,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa26-m52a",
+  "nivel": 2,
+  "kB": 53.9,
+  "triangulos": 2210,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa18-m52a",
+  "nivel": 0,
+  "kB": 96.8,
+  "triangulos": 9044,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa18-m52a",
+  "nivel": 1,
+  "kB": 64.2,
+  "triangulos": 3920,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa18-m52a",
+  "nivel": 2,
+  "kB": 54.5,
+  "triangulos": 2270,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa26-m52m",
+  "nivel": 0,
+  "kB": 115.1,
+  "triangulos": 14194,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa26-m52m",
+  "nivel": 1,
+  "kB": 69.6,
+  "triangulos": 5106,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa26-m52m",
+  "nivel": 2,
+  "kB": 56.9,
+  "triangulos": 2830,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa18-m52m",
+  "nivel": 0,
+  "kB": 120.1,
+  "triangulos": 14324,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa18-m52m",
+  "nivel": 1,
+  "kB": 70.2,
+  "triangulos": 5160,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa18-m52m",
+  "nivel": 2,
+  "kB": 57.5,
+  "triangulos": 2890,
+  "mallas": 18
+ },
+ {
+  "modelo": "vspa26-p53",
+  "nivel": 0,
+  "kB": 161.4,
+  "triangulos": 25714,
+  "mallas": 24
+ },
+ {
+  "modelo": "vspa26-p53",
+  "nivel": 1,
+  "kB": 92.7,
+  "triangulos": 8746,
+  "mallas": 24
+ },
+ {
+  "modelo": "vspa26-p53",
+  "nivel": 2,
+  "kB": 73.2,
+  "triangulos": 4650,
+  "mallas": 24
+ },
+ {
+  "modelo": "vspa18-p53",
+  "nivel": 0,
+  "kB": 166.4,
+  "triangulos": 25844,
+  "mallas": 24
+ },
+ {
+  "modelo": "vspa18-p53",
+  "nivel": 1,
+  "kB": 93.3,
+  "triangulos": 8800,
+  "mallas": 24
+ },
+ {
+  "modelo": "vspa18-p53",
+  "nivel": 2,
+  "kB": 73.8,
+  "triangulos": 4710,
+  "mallas": 24
+ },
+ {
+  "modelo": "vspa26-t32",
+  "nivel": 0,
+  "kB": 112.5,
+  "triangulos": 12594,
+  "mallas": 27
+ },
+ {
+  "modelo": "vspa26-t32",
+  "nivel": 1,
+  "kB": 79.2,
+  "triangulos": 5226,
+  "mallas": 27
+ },
+ {
+  "modelo": "vspa26-t32",
+  "nivel": 2,
+  "kB": 67.4,
+  "triangulos": 2890,
+  "mallas": 27
+ },
+ {
+  "modelo": "vspa18-t32",
+  "nivel": 0,
+  "kB": 116.4,
+  "triangulos": 12724,
+  "mallas": 27
+ },
+ {
+  "modelo": "vspa18-t32",
+  "nivel": 1,
+  "kB": 79,
+  "triangulos": 5280,
+  "mallas": 27
+ },
+ {
+  "modelo": "vspa18-t32",
+  "nivel": 2,
+  "kB": 67.4,
+  "triangulos": 2950,
+  "mallas": 27
+ },
+ {
+  "modelo": "servo26-p1-b52",
+  "nivel": 0,
+  "kB": 98.4,
+  "triangulos": 9098,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo26-p1-b52",
+  "nivel": 1,
+  "kB": 65.4,
+  "triangulos": 3874,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo26-p1-b52",
+  "nivel": 2,
+  "kB": 56,
+  "triangulos": 2210,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo18-p1-b52",
+  "nivel": 0,
+  "kB": 99.3,
+  "triangulos": 9228,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo18-p1-b52",
+  "nivel": 1,
+  "kB": 66.1,
+  "triangulos": 3928,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo18-p1-b52",
+  "nivel": 2,
+  "kB": 56.5,
+  "triangulos": 2270,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo26-formac-b52",
+  "nivel": 0,
+  "kB": 156,
+  "triangulos": 13538,
+  "mallas": 29
+ },
+ {
+  "modelo": "servo26-formac-b52",
+  "nivel": 1,
+  "kB": 98.3,
+  "triangulos": 5754,
+  "mallas": 29
+ },
+ {
+  "modelo": "servo26-formac-b52",
+  "nivel": 2,
+  "kB": 78.8,
+  "triangulos": 3210,
+  "mallas": 29
+ },
+ {
+  "modelo": "central26-m8-b52",
+  "nivel": 0,
+  "kB": 109,
+  "triangulos": 10178,
+  "mallas": 23
+ },
+ {
+  "modelo": "central26-m8-b52",
+  "nivel": 1,
+  "kB": 73.1,
+  "triangulos": 4474,
+  "mallas": 23
+ },
+ {
+  "modelo": "central26-m8-b52",
+  "nivel": 2,
+  "kB": 61.9,
+  "triangulos": 2570,
+  "mallas": 23
+ },
+ {
+  "modelo": "central26-m12-b52",
+  "nivel": 0,
+  "kB": 113.9,
+  "triangulos": 11138,
+  "mallas": 23
+ },
+ {
+  "modelo": "central26-m12-b52",
+  "nivel": 1,
+  "kB": 75.7,
+  "triangulos": 4954,
+  "mallas": 23
+ },
+ {
+  "modelo": "central26-m12-b52",
+  "nivel": 2,
+  "kB": 61.9,
+  "triangulos": 2570,
+  "mallas": 23
+ },
+ {
+  "modelo": "servo18-formac-b52",
+  "nivel": 0,
+  "kB": 165.6,
+  "triangulos": 13668,
+  "mallas": 29
+ },
+ {
+  "modelo": "servo18-formac-b52",
+  "nivel": 1,
+  "kB": 100.7,
+  "triangulos": 5808,
+  "mallas": 29
+ },
+ {
+  "modelo": "servo18-formac-b52",
+  "nivel": 2,
+  "kB": 77.7,
+  "triangulos": 3270,
+  "mallas": 29
+ },
+ {
+  "modelo": "central18-m8-b52",
+  "nivel": 0,
+  "kB": 111.7,
+  "triangulos": 10308,
+  "mallas": 23
+ },
+ {
+  "modelo": "central18-m8-b52",
+  "nivel": 1,
+  "kB": 78.4,
+  "triangulos": 4528,
+  "mallas": 23
+ },
+ {
+  "modelo": "central18-m8-b52",
+  "nivel": 2,
+  "kB": 64.3,
+  "triangulos": 2630,
+  "mallas": 23
+ },
+ {
+  "modelo": "central18-m12-b52",
+  "nivel": 0,
+  "kB": 118.1,
+  "triangulos": 11588,
+  "mallas": 23
+ },
+ {
+  "modelo": "central18-m12-b52",
+  "nivel": 1,
+  "kB": 81.9,
+  "triangulos": 5168,
+  "mallas": 23
+ },
+ {
+  "modelo": "central18-m12-b52",
+  "nivel": 2,
+  "kB": 64.3,
+  "triangulos": 2630,
+  "mallas": 23
+ },
+ {
+  "modelo": "servo26-p1-m52a",
+  "nivel": 0,
+  "kB": 100.3,
+  "triangulos": 8926,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo26-p1-m52a",
+  "nivel": 1,
+  "kB": 66.7,
+  "triangulos": 3830,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo26-p1-m52a",
+  "nivel": 2,
+  "kB": 55.5,
+  "triangulos": 2190,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo18-p1-m52a",
+  "nivel": 0,
+  "kB": 101.3,
+  "triangulos": 9056,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo18-p1-m52a",
+  "nivel": 1,
+  "kB": 66.9,
+  "triangulos": 3884,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo18-p1-m52a",
+  "nivel": 2,
+  "kB": 55.9,
+  "triangulos": 2250,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo26-formac-m52a",
+  "nivel": 0,
+  "kB": 133.5,
+  "triangulos": 11146,
+  "mallas": 23
+ },
+ {
+  "modelo": "servo26-formac-m52a",
+  "nivel": 1,
+  "kB": 84.2,
+  "triangulos": 4770,
+  "mallas": 23
+ },
+ {
+  "modelo": "servo26-formac-m52a",
+  "nivel": 2,
+  "kB": 69.3,
+  "triangulos": 2690,
+  "mallas": 23
+ },
+ {
+  "modelo": "central26-m8-m52a",
+  "nivel": 0,
+  "kB": 109.7,
+  "triangulos": 10018,
+  "mallas": 22
+ },
+ {
+  "modelo": "central26-m8-m52a",
+  "nivel": 1,
+  "kB": 73.4,
+  "triangulos": 4394,
+  "mallas": 22
+ },
+ {
+  "modelo": "central26-m8-m52a",
+  "nivel": 2,
+  "kB": 62,
+  "triangulos": 2530,
+  "mallas": 22
+ },
+ {
+  "modelo": "central26-m12-m52a",
+  "nivel": 0,
+  "kB": 114.5,
+  "triangulos": 10978,
+  "mallas": 22
+ },
+ {
+  "modelo": "central26-m12-m52a",
+  "nivel": 1,
+  "kB": 76,
+  "triangulos": 4874,
+  "mallas": 22
+ },
+ {
+  "modelo": "central26-m12-m52a",
+  "nivel": 2,
+  "kB": 62,
+  "triangulos": 2530,
+  "mallas": 22
+ },
+ {
+  "modelo": "servo18-formac-m52a",
+  "nivel": 0,
+  "kB": 134.6,
+  "triangulos": 11276,
+  "mallas": 23
+ },
+ {
+  "modelo": "servo18-formac-m52a",
+  "nivel": 1,
+  "kB": 84.9,
+  "triangulos": 4824,
+  "mallas": 23
+ },
+ {
+  "modelo": "servo18-formac-m52a",
+  "nivel": 2,
+  "kB": 69.7,
+  "triangulos": 2750,
+  "mallas": 23
+ },
+ {
+  "modelo": "central18-m8-m52a",
+  "nivel": 0,
+  "kB": 112.3,
+  "triangulos": 10148,
+  "mallas": 22
+ },
+ {
+  "modelo": "central18-m8-m52a",
+  "nivel": 1,
+  "kB": 78.8,
+  "triangulos": 4448,
+  "mallas": 22
+ },
+ {
+  "modelo": "central18-m8-m52a",
+  "nivel": 2,
+  "kB": 64.4,
+  "triangulos": 2590,
+  "mallas": 22
+ },
+ {
+  "modelo": "central18-m12-m52a",
+  "nivel": 0,
+  "kB": 118.8,
+  "triangulos": 11428,
+  "mallas": 22
+ },
+ {
+  "modelo": "central18-m12-m52a",
+  "nivel": 1,
+  "kB": 82.2,
+  "triangulos": 5088,
+  "mallas": 22
+ },
+ {
+  "modelo": "central18-m12-m52a",
+  "nivel": 2,
+  "kB": 64.4,
+  "triangulos": 2590,
+  "mallas": 22
+ },
+ {
+  "modelo": "servo26-p1-m52m",
+  "nivel": 0,
+  "kB": 123.8,
+  "triangulos": 14206,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo26-p1-m52m",
+  "nivel": 1,
+  "kB": 72.8,
+  "triangulos": 5070,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo26-p1-m52m",
+  "nivel": 2,
+  "kB": 58.4,
+  "triangulos": 2810,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo18-p1-m52m",
+  "nivel": 0,
+  "kB": 124.7,
+  "triangulos": 14336,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo18-p1-m52m",
+  "nivel": 1,
+  "kB": 72.9,
+  "triangulos": 5124,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo18-p1-m52m",
+  "nivel": 2,
+  "kB": 58.9,
+  "triangulos": 2870,
+  "mallas": 17
+ },
+ {
+  "modelo": "servo26-formac-m52m",
+  "nivel": 0,
+  "kB": 157,
+  "triangulos": 16426,
+  "mallas": 23
+ },
+ {
+  "modelo": "servo26-formac-m52m",
+  "nivel": 1,
+  "kB": 90.2,
+  "triangulos": 6010,
+  "mallas": 23
+ },
+ {
+  "modelo": "servo26-formac-m52m",
+  "nivel": 2,
+  "kB": 72.4,
+  "triangulos": 3310,
+  "mallas": 23
+ },
+ {
+  "modelo": "central26-m8-m52m",
+  "nivel": 0,
+  "kB": 133.1,
+  "triangulos": 15298,
+  "mallas": 22
+ },
+ {
+  "modelo": "central26-m8-m52m",
+  "nivel": 1,
+  "kB": 79.4,
+  "triangulos": 5634,
+  "mallas": 22
+ },
+ {
+  "modelo": "central26-m8-m52m",
+  "nivel": 2,
+  "kB": 65,
+  "triangulos": 3150,
+  "mallas": 22
+ },
+ {
+  "modelo": "central26-m12-m52m",
+  "nivel": 0,
+  "kB": 137.9,
+  "triangulos": 16258,
+  "mallas": 22
+ },
+ {
+  "modelo": "central26-m12-m52m",
+  "nivel": 1,
+  "kB": 82,
+  "triangulos": 6114,
+  "mallas": 22
+ },
+ {
+  "modelo": "central26-m12-m52m",
+  "nivel": 2,
+  "kB": 65,
+  "triangulos": 3150,
+  "mallas": 22
+ },
+ {
+  "modelo": "servo18-formac-m52m",
+  "nivel": 0,
+  "kB": 157.9,
+  "triangulos": 16556,
+  "mallas": 23
+ },
+ {
+  "modelo": "servo18-formac-m52m",
+  "nivel": 1,
+  "kB": 90.9,
+  "triangulos": 6064,
+  "mallas": 23
+ },
+ {
+  "modelo": "servo18-formac-m52m",
+  "nivel": 2,
+  "kB": 72.8,
+  "triangulos": 3370,
+  "mallas": 23
+ },
+ {
+  "modelo": "central18-m8-m52m",
+  "nivel": 0,
+  "kB": 135.7,
+  "triangulos": 15428,
+  "mallas": 22
+ },
+ {
+  "modelo": "central18-m8-m52m",
+  "nivel": 1,
+  "kB": 84.8,
+  "triangulos": 5688,
+  "mallas": 22
+ },
+ {
+  "modelo": "central18-m8-m52m",
+  "nivel": 2,
+  "kB": 67.4,
+  "triangulos": 3210,
+  "mallas": 22
+ },
+ {
+  "modelo": "central18-m12-m52m",
+  "nivel": 0,
+  "kB": 142.2,
+  "triangulos": 16708,
+  "mallas": 22
+ },
+ {
+  "modelo": "central18-m12-m52m",
+  "nivel": 1,
+  "kB": 88.2,
+  "triangulos": 6328,
+  "mallas": 22
+ },
+ {
+  "modelo": "central18-m12-m52m",
+  "nivel": 2,
+  "kB": 67.4,
+  "triangulos": 3210,
+  "mallas": 22
+ },
+ {
+  "modelo": "deteccion26-m52m",
+  "nivel": 0,
+  "kB": 165.3,
+  "triangulos": 16918,
+  "mallas": 25
+ },
+ {
+  "modelo": "deteccion26-m52m",
+  "nivel": 1,
+  "kB": 94.8,
+  "triangulos": 6214,
+  "mallas": 25
+ },
+ {
+  "modelo": "deteccion26-m52m",
+  "nivel": 2,
+  "kB": 75.8,
+  "triangulos": 3410,
+  "mallas": 25
+ },
+ {
+  "modelo": "servo26-p1-p53",
+  "nivel": 0,
+  "kB": 170.3,
+  "triangulos": 26058,
+  "mallas": 24
+ },
+ {
+  "modelo": "servo26-p1-p53",
+  "nivel": 1,
+  "kB": 96.3,
+  "triangulos": 8834,
+  "mallas": 24
+ },
+ {
+  "modelo": "servo26-p1-p53",
+  "nivel": 2,
+  "kB": 76.9,
+  "triangulos": 4690,
+  "mallas": 24
+ },
+ {
+  "modelo": "servo18-p1-p53",
+  "nivel": 0,
+  "kB": 171.2,
+  "triangulos": 26188,
+  "mallas": 24
+ },
+ {
+  "modelo": "servo18-p1-p53",
+  "nivel": 1,
+  "kB": 97,
+  "triangulos": 8888,
+  "mallas": 24
+ },
+ {
+  "modelo": "servo18-p1-p53",
+  "nivel": 2,
+  "kB": 77.4,
+  "triangulos": 4750,
+  "mallas": 24
+ },
+ {
+  "modelo": "servo26-formac-p53",
+  "nivel": 0,
+  "kB": 227.9,
+  "triangulos": 30498,
+  "mallas": 36
+ },
+ {
+  "modelo": "servo26-formac-p53",
+  "nivel": 1,
+  "kB": 129.2,
+  "triangulos": 10714,
+  "mallas": 36
+ },
+ {
+  "modelo": "servo26-formac-p53",
+  "nivel": 2,
+  "kB": 99.7,
+  "triangulos": 5690,
+  "mallas": 36
+ },
+ {
+  "modelo": "central26-m8-p53",
+  "nivel": 0,
+  "kB": 180.9,
+  "triangulos": 27138,
+  "mallas": 30
+ },
+ {
+  "modelo": "central26-m8-p53",
+  "nivel": 1,
+  "kB": 104,
+  "triangulos": 9434,
+  "mallas": 30
+ },
+ {
+  "modelo": "central26-m8-p53",
+  "nivel": 2,
+  "kB": 82.8,
+  "triangulos": 5050,
+  "mallas": 30
+ },
+ {
+  "modelo": "central26-m12-p53",
+  "nivel": 0,
+  "kB": 185.8,
+  "triangulos": 28098,
+  "mallas": 30
+ },
+ {
+  "modelo": "central26-m12-p53",
+  "nivel": 1,
+  "kB": 106.6,
+  "triangulos": 9914,
+  "mallas": 30
+ },
+ {
+  "modelo": "central26-m12-p53",
+  "nivel": 2,
+  "kB": 82.8,
+  "triangulos": 5050,
+  "mallas": 30
+ },
+ {
+  "modelo": "servo18-formac-p53",
+  "nivel": 0,
+  "kB": 237.4,
+  "triangulos": 30628,
+  "mallas": 36
+ },
+ {
+  "modelo": "servo18-formac-p53",
+  "nivel": 1,
+  "kB": 131.6,
+  "triangulos": 10768,
+  "mallas": 36
+ },
+ {
+  "modelo": "servo18-formac-p53",
+  "nivel": 2,
+  "kB": 98.6,
+  "triangulos": 5750,
+  "mallas": 36
+ },
+ {
+  "modelo": "central18-m8-p53",
+  "nivel": 0,
+  "kB": 183.5,
+  "triangulos": 27268,
+  "mallas": 30
+ },
+ {
+  "modelo": "central18-m8-p53",
+  "nivel": 1,
+  "kB": 109.3,
+  "triangulos": 9488,
+  "mallas": 30
+ },
+ {
+  "modelo": "central18-m8-p53",
+  "nivel": 2,
+  "kB": 85.2,
+  "triangulos": 5110,
+  "mallas": 30
+ },
+ {
+  "modelo": "central18-m12-p53",
+  "nivel": 0,
+  "kB": 190,
+  "triangulos": 28548,
+  "mallas": 30
+ },
+ {
+  "modelo": "central18-m12-p53",
+  "nivel": 1,
+  "kB": 112.8,
+  "triangulos": 10128,
+  "mallas": 30
+ },
+ {
+  "modelo": "central18-m12-p53",
+  "nivel": 2,
+  "kB": 85.2,
+  "triangulos": 5110,
+  "mallas": 30
+ },
+ {
+  "modelo": "servo26-p1-t32",
+  "nivel": 0,
+  "kB": 118.9,
+  "triangulos": 12938,
+  "mallas": 27
+ },
+ {
+  "modelo": "servo26-p1-t32",
+  "nivel": 1,
+  "kB": 80.2,
+  "triangulos": 5314,
+  "mallas": 27
+ },
+ {
+  "modelo": "servo26-p1-t32",
+  "nivel": 2,
+  "kB": 68.5,
+  "triangulos": 2930,
+  "mallas": 27
+ },
+ {
+  "modelo": "servo18-p1-t32",
+  "nivel": 0,
+  "kB": 118.6,
+  "triangulos": 13068,
+  "mallas": 27
+ },
+ {
+  "modelo": "servo18-p1-t32",
+  "nivel": 1,
+  "kB": 80.1,
+  "triangulos": 5368,
+  "mallas": 27
+ },
+ {
+  "modelo": "servo18-p1-t32",
+  "nivel": 2,
+  "kB": 68.3,
+  "triangulos": 2990,
+  "mallas": 27
+ },
+ {
+  "modelo": "servo26-formac-t32",
+  "nivel": 0,
+  "kB": 178.6,
+  "triangulos": 17378,
+  "mallas": 39
+ },
+ {
+  "modelo": "servo26-formac-t32",
+  "nivel": 1,
+  "kB": 115.3,
+  "triangulos": 7194,
+  "mallas": 39
+ },
+ {
+  "modelo": "servo26-formac-t32",
+  "nivel": 2,
+  "kB": 93.5,
+  "triangulos": 3930,
+  "mallas": 39
+ },
+ {
+  "modelo": "central26-m8-t32",
+  "nivel": 0,
+  "kB": 131.6,
+  "triangulos": 14018,
+  "mallas": 33
+ },
+ {
+  "modelo": "central26-m8-t32",
+  "nivel": 1,
+  "kB": 90.1,
+  "triangulos": 5914,
+  "mallas": 33
+ },
+ {
+  "modelo": "central26-m8-t32",
+  "nivel": 2,
+  "kB": 76.7,
+  "triangulos": 3290,
+  "mallas": 33
+ },
+ {
+  "modelo": "central26-m12-t32",
+  "nivel": 0,
+  "kB": 136.4,
+  "triangulos": 14978,
+  "mallas": 33
+ },
+ {
+  "modelo": "central26-m12-t32",
+  "nivel": 1,
+  "kB": 92.7,
+  "triangulos": 6394,
+  "mallas": 33
+ },
+ {
+  "modelo": "central26-m12-t32",
+  "nivel": 2,
+  "kB": 76.7,
+  "triangulos": 3290,
+  "mallas": 33
+ },
+ {
+  "modelo": "servo18-formac-t32",
+  "nivel": 0,
+  "kB": 187,
+  "triangulos": 17508,
+  "mallas": 39
+ },
+ {
+  "modelo": "servo18-formac-t32",
+  "nivel": 1,
+  "kB": 116.9,
+  "triangulos": 7248,
+  "mallas": 39
+ },
+ {
+  "modelo": "servo18-formac-t32",
+  "nivel": 2,
+  "kB": 91.7,
+  "triangulos": 3990,
+  "mallas": 39
+ },
+ {
+  "modelo": "central18-m8-t32",
+  "nivel": 0,
+  "kB": 133.1,
+  "triangulos": 14148,
+  "mallas": 33
+ },
+ {
+  "modelo": "central18-m8-t32",
+  "nivel": 1,
+  "kB": 94.6,
+  "triangulos": 5968,
+  "mallas": 33
+ },
+ {
+  "modelo": "central18-m8-t32",
+  "nivel": 2,
+  "kB": 78.3,
+  "triangulos": 3350,
+  "mallas": 33
+ },
+ {
+  "modelo": "central18-m12-t32",
+  "nivel": 0,
+  "kB": 139.5,
+  "triangulos": 15428,
+  "mallas": 33
+ },
+ {
+  "modelo": "central18-m12-t32",
+  "nivel": 1,
+  "kB": 98.1,
+  "triangulos": 6608,
+  "mallas": 33
+ },
+ {
+  "modelo": "central18-m12-t32",
+  "nivel": 2,
+  "kB": 78.3,
+  "triangulos": 3350,
+  "mallas": 33
+ },
+ {
+  "modelo": "formab26-b52",
+  "nivel": 0,
+  "kB": 123,
+  "triangulos": 10402,
+  "mallas": 23
+ },
+ {
+  "modelo": "formab26-b52",
+  "nivel": 1,
+  "kB": 78.9,
+  "triangulos": 4442,
+  "mallas": 23
+ },
+ {
+  "modelo": "formab26-b52",
+  "nivel": 2,
+  "kB": 64.9,
+  "triangulos": 2490,
+  "mallas": 23
+ },
+ {
+  "modelo": "formab26-m52a",
+  "nivel": 0,
+  "kB": 110.8,
+  "triangulos": 9578,
+  "mallas": 20
+ },
+ {
+  "modelo": "formab26-m52a",
+  "nivel": 1,
+  "kB": 73,
+  "triangulos": 4114,
+  "mallas": 20
+ },
+ {
+  "modelo": "formab26-m52a",
+  "nivel": 2,
+  "kB": 60.9,
+  "triangulos": 2330,
+  "mallas": 20
+ },
+ {
+  "modelo": "formab26-m52m",
+  "nivel": 0,
+  "kB": 134.2,
+  "triangulos": 14858,
+  "mallas": 20
+ },
+ {
+  "modelo": "formab26-m52m",
+  "nivel": 1,
+  "kB": 79.1,
+  "triangulos": 5354,
+  "mallas": 20
+ },
+ {
+  "modelo": "formab26-m52m",
+  "nivel": 2,
+  "kB": 63.9,
+  "triangulos": 2950,
+  "mallas": 20
+ },
+ {
+  "modelo": "formab26-p53",
+  "nivel": 0,
+  "kB": 163.5,
+  "triangulos": 20002,
+  "mallas": 25
+ },
+ {
+  "modelo": "formab26-p53",
+  "nivel": 1,
+  "kB": 92.4,
+  "triangulos": 6842,
+  "mallas": 25
+ },
+ {
+  "modelo": "formab26-p53",
+  "nivel": 2,
+  "kB": 73.1,
+  "triangulos": 3690,
+  "mallas": 25
+ },
+ {
+  "modelo": "detalle-546697",
+  "nivel": 0,
+  "kB": 1282.7,
+  "triangulos": 154176,
+  "mallas": 57
+ },
+ {
+  "modelo": "detalle-546697",
+  "nivel": 1,
+  "kB": 520.9,
+  "triangulos": 49210,
+  "mallas": 57
+ },
+ {
+  "modelo": "detalle-546697",
+  "nivel": 2,
+  "kB": 281.2,
+  "triangulos": 22264,
+  "mallas": 57
+ }
+]

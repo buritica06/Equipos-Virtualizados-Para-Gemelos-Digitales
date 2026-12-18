@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>Gemelo digital · Electroválvulas ISO 15407-1</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #11151b; font-family: system-ui, 'Segoe UI', sans-serif; color: #e8edf2; }
+      #lienzo { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+      #barra { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); display: flex; gap: 10px; z-index: 2; }
+      #barra button { font: 600 17px system-ui, sans-serif; padding: 12px 20px; border-radius: 10px; border: 0; cursor: pointer; background: #1f6fd1; color: #fff; }
+      #barra button:disabled { background: #39414b; color: #8b96a3; cursor: not-allowed; }
+      #barra button.ar { background: #0d8a6a; }
+      #carga { position: fixed; inset: 0; display: grid; place-items: center; font-size: 20px; background: #11151b; z-index: 3; transition: opacity .4s; }
+      #carga.oculto { opacity: 0; pointer-events: none; }
+      #ayuda { position: fixed; left: 14px; bottom: 14px; font-size: 13px; color: #9aa6b2; z-index: 2; max-width: 34ch; line-height: 1.4; }
+    </style>
+  </head>
+  <body>
+    <canvas id="lienzo"></canvas>
+    <div id="carga">Cargando el gemelo digital…</div>
+    <div id="barra">
+      <button id="btnVR" disabled>Entrar en VR</button>
+      <button id="btnAR" class="ar" disabled>Entrar en MR (passthrough)</button>
+    </div>
+    <div id="ayuda">Ratón: arrastra para girar, rueda para acercar, clic derecho para desplazar. Haz clic en los paneles para usarlos.</div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

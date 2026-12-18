@@ -1,0 +1,33 @@
+{
+  "name": "gemelo-electrovalvulas-vsva",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gemelo virtual WebXR de las electroválvulas Festo VSVA (ISO 15407-1) — MEC42, IUB",
+  "scripts": {
+    "extraer": "node scripts/extraer-catalogo.mjs && node scripts/pendientes.mjs",
+    "modelos": "node scripts/generar-modelos.mjs",
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "gauntlet": "node scripts/gauntlet.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "ajv": "^8.20.0",
+    "iwer": "^2.9.2",
+    "ktx-parse": "^2.0.0",
+    "ktx2-encoder": "^0.6.0",
+    "meshoptimizer": "^1.3.0",
+    "pdfjs-dist": "^6.5.438",
+    "playwright": "^1.66.1",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

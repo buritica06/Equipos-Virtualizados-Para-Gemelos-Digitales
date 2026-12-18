@@ -1,0 +1,95 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "valvulas.schema.json",
+  "title": "Catálogo de electroválvulas VSVA/VSPA/VSCS (fuente única del gemelo virtual)",
+  "type": "object",
+  "required": ["meta", "funciones", "bloques", "patronISO15407", "correderas", "modelos", "referencias", "pendientes"],
+  "definitions": {
+    "rango": {
+      "type": ["object", "null"],
+      "required": ["min", "max"],
+      "properties": { "min": { "type": "number" }, "max": { "type": "number" } },
+      "additionalProperties": false
+    },
+    "caudal": {
+      "type": ["object", "null"],
+      "required": ["valvula", "placaIndividual", "concatenacion", "nominal"],
+      "properties": {
+        "valvula": { "type": "number", "exclusiveMinimum": 0 },
+        "placaIndividual": { "type": "number", "exclusiveMinimum": 0 },
+        "concatenacion": { "type": "number", "exclusiveMinimum": 0 },
+        "nominal": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "cotas": {
+      "type": "object",
+      "required": ["conjunto", "B1"],
+      "properties": {
+        "conjunto": { "type": "string" },
+        "B1": { "type": "number", "exclusiveMinimum": 0 },
+        "L1": { "type": "number", "exclusiveMinimum": 0 }
+      },
+      "additionalProperties": { "type": ["number", "string"] }
+    },
+    "referencia": {
+      "type": "object",
+      "required": [
+        "articulo", "codigo", "serie", "tipo", "tamano_mm", "funcion", "funcionTexto", "vias", "reposicion",
+        "pilotaje", "tension", "conector", "caudalNominal_lmin", "presionTrabajo_bar", "cotas_mm",
+        "bloque", "modelo", "paginas"
+      ],
+      "properties": {
+        "articulo": { "type": "string", "pattern": "^[0-9]{6,7}$" },
+        "codigo": { "type": "string", "pattern": "^(VSVA|VSPA|VSCS)-B[A-Z0-9-]+$" },
+        "serie": { "enum": ["VSVA", "VSPA", "VSCS"] },
+        "tipo": { "enum": ["electrovalvula", "sinServopilotaje", "neumatica", "servopilotada"] },
+        "tamano_mm": { "enum": [18, 26, null] },
+        "funcion": { "enum": ["T32C", "T32U", "T32H", "M52", "B52", "D52", "P53C", "P53U", "P53E", null] },
+        "funcionTexto": { "type": "string", "minLength": 5 },
+        "vias": { "type": "string" },
+        "reposicion": { "type": ["string", "null"] },
+        "pilotaje": { "type": ["string", "null"] },
+        "tension": { "type": ["string", "null"] },
+        "conector": { "type": ["string", "null"] },
+        "conectorId": { "type": ["string", "null"] },
+        "indicacionLED": { "type": ["boolean", "null"] },
+        "accionamientoManual": { "type": ["string", "null"] },
+        "sensor": { "type": ["string", "null"] },
+        "caudalNominal_lmin": { "type": ["number", "null"] },
+        "caudal_lmin": { "$ref": "#/definitions/caudal" },
+        "presionTrabajo_bar": { "$ref": "#/definitions/rango" },
+        "presionMando_bar": { "$ref": "#/definitions/rango" },
+        "tiempos_ms": { "type": ["object", "null"], "additionalProperties": { "type": "number" } },
+        "peso_g": { "type": ["number", "null"] },
+        "cotas_mm": { "$ref": "#/definitions/cotas" },
+        "bloque": { "type": "string" },
+        "modelo": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "paginas": { "type": "array", "minItems": 1, "items": { "type": "integer", "minimum": 1, "maximum": 85 } },
+        "estacion": { "type": ["object", "null"] }
+      },
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["titulo", "fabricante", "documento", "edicion", "archivo", "unidades"],
+      "properties": { "edicion": { "const": "2024/12" } }
+    },
+    "funciones": { "type": "object", "minProperties": 9 },
+    "bloques": { "type": "object", "minProperties": 9 },
+    "patronISO15407": { "type": "object", "required": ["18", "26"] },
+    "correderas": { "type": "object", "required": ["origen", "disenos"] },
+    "modelos": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["id", "serie", "bloque", "cotas_mm", "referencias"],
+        "properties": { "referencias": { "type": "integer", "minimum": 1 } }
+      }
+    },
+    "referencias": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/referencia" } },
+    "pendientes": { "type": "array" }
+  }
+}
