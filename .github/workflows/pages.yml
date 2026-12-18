@@ -1,0 +1,56 @@
+name: Publicar en GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: '1. Valvulas/package-lock.json'
+
+      - name: Instalar dependencias (válvulas)
+        working-directory: '1. Valvulas'
+        run: npm ci
+
+      - name: Compilar el visor de válvulas
+        working-directory: '1. Valvulas'
+        run: npx vite build --base "/${{ github.event.repository.name }}/valvulas/" --outDir ../_site/valvulas --emptyOutDir
+
+      - name: Portada del sitio
+        run: |
+          cp sitio/index.html _site/index.html
+          mkdir -p _site/img
+          cp '1. Valvulas/docs/evidencias/detalle_546697_montado.png' _site/img/valvulas.png
+          touch _site/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  desplegar:
+    needs: compilar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4
